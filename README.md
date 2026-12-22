@@ -54,7 +54,8 @@ Workers & Pages, then set the Workers Builds commands:
 
 Workers Builds deploys `main` and gives each pull request a Preview URL. The E2E
 workflow runs Playwright against the Preview, and against the live domain after
-a merge. `vp run deploy` deploys from your machine with `wrangler login`.
+a merge. `vp run deploy` deploys from your machine with
+`pnpm exec wrangler login`.
 
 Change the production URL in `astro.config.ts` and the routes in
 `wrangler.jsonc`.
